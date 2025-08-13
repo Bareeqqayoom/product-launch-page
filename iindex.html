@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OvenX Product Launch</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/product.css" />
+</head>
+<body>
+
+  <!-- Brand Name with professional glow background -->
+  <div class="brand-name-container">
+    <h1 class="brand-name">OvenX</h1>
+  </div>
+
+  <!-- Tagline -->
+  <div class="tagline">Master Every Meal. Revolutionize Your Kitchen.</div>
+
+  <!-- Centered 3D Oven Animation -->
+  <div class="oven-3d-container">
+    <img src="3d.jpg" alt="3D Oven Animation" class="oven-3d" />
+  </div>
+
+  <!-- Main Content Box: Features, Discount, Reviews -->
+  <div class="main-content-box">
+
+    <!-- Features Section -->
+    <section class="features-section">
+      <h2>Features</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <img src="fast_heating.jpeg" alt="Fast Heating" />
+          <h3>Fast Heating</h3>
+          <p>Preheats in under 3 minutes for quick cooking.</p>
+        </div>
+        <div class="feature-card">
+          <img src="smart_control.jpeg" alt="Smart Control" />
+          <h3>Smart Control</h3>
+          <p>Wi-Fi app lets you control settings remotely.</p>
+        </div>
+        <div class="feature-card">
+          <img src="safe_design.jpg" alt="Safe Design" />
+          <h3>Safe Design</h3>
+          <p>Child lock and auto-shut for peace of mind.</p>
+        </div>
+        <div class="feature-card">
+          <img src="3d.jpg" alt="Multi Modes" />
+          <h3>Multi Modes</h3>
+          <p>Roast, bake, grill, and dehydrate—all in one oven.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Discount Banner Section -->
+    <section class="discount-banner">
+      🔥 Launch Offer: 20% OFF! Use code HOTSTART2025 🔥
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <h2>Customer Reviews</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"The OvenX changed my weeknight dinners! Super fast and easy to use."</blockquote>
+          <span>- Priya S.</span>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★☆</div>
+          <blockquote>"Love the smart controls, I can preheat while coming home!"</blockquote>
+          <span>- Rohan A.</span>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Really stylish and the color options are bold. Highly recommend."</blockquote>
+          <span>- Neha D.</span>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Pricing Section -->
+  <section class="pricing-section">
+    <h2>Pricing & Plans</h2>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3>Basic</h3>
+        <p>₹19,999</p>
+        <ul>
+          <li>Classic OvenX</li>
+          <li>Manual Controls</li>
+        </ul>
+        <button class="btn">Buy Now</button>
+      </div>
+      <div class="pricing-card recommended">
+        <h3>Smart</h3>
+        <p>₹25,999</p>
+        <ul>
+          <li>App Connectivity</li>
+          <li>All modes unlocked</li>
+        </ul>
+        <button class="btn">Buy Now</button>
+      </div>
+      <div class="pricing-card">
+        <h3>Pro</h3>
+        <p>₹29,999</p>
+        <ul>
+          <li>Voice Control</li>
+          <li>Priority Support</li>
+        </ul>
+        <button class="btn">Buy Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section class="cta-section">
+    <button class="btn big-cta">Buy Now</button>
+    <div class="timer">Launching in: <span id="timer"></span></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    OvenX Pvt Ltd | Contact: hello@ovenx.co.in | Terms | Privacy
+  </footer>
+
+  <!-- Countdown Script -->
+  <script>
+    function launchCountdown() {
+      const launchDate = new Date('2025-08-20T00:00:00+05:30');
+      const timer = document.getElementById('timer');
+      setInterval(() => {
+        const now = new Date();
+        const diff = launchDate - now;
+        if (diff <= 0) {
+          timer.innerText = "Available Now!";
+          return;
+        }
+        const days = Math.floor(diff / 1000 / 60 / 60 / 24);
+        const hours = Math.floor((diff / 1000 / 60 / 60) % 24);
+        const minutes = Math.floor((diff / 1000 / 60) % 60);
+        timer.innerText = `${days}d ${hours}h ${minutes}m`;
+      }, 1000);
+    }
+    launchCountdown();
+  </script>
+</body>
+</html>
